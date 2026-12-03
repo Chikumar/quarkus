@@ -17,7 +17,7 @@ public class MyReactiveEntity extends ManagedEntity.Reactive {
     public String foo;
     public String bar;
 
-    interface ManagedReactiveQueries extends ManagedRepository.Reactive<MyReactiveEntity> {
+    public interface ManagedReactiveQueries extends ManagedRepository.Reactive<MyReactiveEntity> {
         default Uni<List<MyReactiveEntity>> findFoos(String val) {
             return list("foo", val);
         }
