@@ -36,4 +36,5 @@ public class QuarkusDataHibernateFunctionalityTest {
                 .statusCode(200)
                 .body(is("OK"));
     }
+
 }
